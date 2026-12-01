@@ -25,7 +25,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026092111;
+$plugin->version   = 2026120100;
+$plugin->release   = 2026120100;
 $plugin->requires  = 2024100700; // 4.5.
 $plugin->component = 'paygw_payway';
 $plugin->supported = [405, 503];
